@@ -1,0 +1,5 @@
+file	public address	date	sha256	note
+onet/db_28_3.zip	https://www.onetcenter.org/dl_files/database/db_28_3_text.zip (O*NET 28.3, May 2024, CC BY 4.0)	2026-12-29	71b9cd7b404743fa9d092070ba1f6ebf3d5e7cfaf983924fb7067815746edea7	fetched by script from onetcenter.org by the census project on 2026-12-23; 13.2 MB
+oews/natsector_M2023_dl.xlsx	https://www.bls.gov/oes/special-requests/oesm23in4.zip (OEWS May 2023, national by sector; bls.gov refuses scripts)	2026-12-29	61ba23b8ea9cab25709741b044c2b865681b23f005791a573eb510c29b95694d	browser download by the project lead on 2026-12-11; stand-in for the national cross-industry file oesm23nat.zip, which the census project does not hold
+aipd/ai_model_predictions.tsv	https://data.uspto.gov/ui/datasets/products/files/ECOPATAI/2020/ai_model_predictions.tsv.zip	not fetched		listed at 1.02 GB on https://www.uspto.gov/ip-policy/economic-research/research-datasets/artificial-intelligence-patent-dataset (read 2026-12-29); above the 50 MB limit
+patents/g_patent.tsv	https://s3.amazonaws.com/data.patentsview.org/download/g_patent.tsv.zip	not fetched		the address refused the script (403) on 2026-12-29; size not read; known to be large

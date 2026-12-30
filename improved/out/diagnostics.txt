@@ -1,0 +1,14 @@
+DIAGNOSTICS, after the side checks; not part of the frozen chain
+D1 task rows of the K2 occupations with no rating filter: 15474 in 744 occupations
+   of which Core / Supplemental: {'Core': 10527, 'Supplemental': 4034, 'n/a': 913}
+D2 occupations=all_onet, no rating filter: 18568 tasks in 887 codes
+D2b occupations=all_onet with the rating filter: 17474 tasks in 846
+D3 mean tasks per sample occupation: 20.48 ; if the 16,817 tasks were spread over the same occupations the mean task weight would be 0.866 times ours
+SECOND CHECK, 29 December 2026, after the side checks; diagnostics only, no choice changed
+D4 occupation = the SOC detailed code, with O*NET's own sub-occupations (.01, .02 ...) pooled into it (weights within the
+   SOC code, two-step means over SOC codes): 17474 tasks in 735 occupations (both inside the 4 percent band of 16,817 and
+   715); cut-offs 3149.42 and 3825.45 (7.3 and 5.5 percent above 2,934 and 3,627, outside the band); value class 19 of 24
+   agree (22 of 24 under K2). It closes the count gap, narrows the cut-off gap and worsens the colours, so no single reading
+   tried closes every side check. Computed by the second check's own independent code, which is not in this folder.
+D5 plain mean over sectors in place of the employment weight: cut-offs 3410.02 and 4089.74; the wage stand-in is not
+   what makes the cut-off gap.

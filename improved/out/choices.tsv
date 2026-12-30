@@ -1,0 +1,21 @@
+id	switch	value	place
+K1	onet_release	28.3	chapter 15, note 1 and references
+K2	occupations	detailed	chapter 15, note 1 (detailed SOC occupations that map to OEWS)
+K3	keep_suppressed	True	not stated; tasks need an importance rating for the weight of note 2
+K4	importance_scale	IM	chapter 15, note 2
+K5	task_weight	IM / sum of IM in the occupation	chapter 15, note 2
+K6	oews_source	sector	chapter 15, note 2; release not printed (BLS cited as undated, accessed 1 August 2024)
+K7	task_value	weight x mean annual earnings	chapter 15, note 2
+K8	task_to_gwa	Tasks to DWAs, DWA Reference; once per GWA	chapter 15, note 2 (mapping file not named)
+K9	gwa_value	mean within occupation, then across occupations	chapter 15, note 2
+K10	threshold	0.8	earlier report (RR-A2655-1), page 10
+K10	max_matches	200	earlier report, page 10
+K10	match_pool	ai	chapter 15, page 63 ('AI patents'); not stated where the cap applies
+K10	year_min	1976	chapter 15, note 1
+K10	year_max	2020	chapter 15, note 1
+K11	task_unit	unique task text	earlier report, page 7
+K12	gwa_patent_mean	two_step	not stated; same as the value of note 2
+K13	n_shown	12	Figure 15.1 shows two groups of 12
+K14	cutoff_set	all	Figure 15.1 legend; how the cut-offs were set is not stated
+K15	embed_model	BERT for Patents (Google), named in the earlier report; exact file not printed	earlier report, pages 4, 8 to 9
+K16	figure_labels	seven printed labels mapped to O*NET 28.3 names (test/targets.tsv)	Figure 15.1

@@ -1,0 +1,11 @@
+checks of a run on the real public files (O*NET 28.3, OEWS May 2023 sector table); the patent part cannot run here
+passed	SC1 O*NET task rows, more than 19,000	ours 19,281	paper 19,000
+passed	SC1 O*NET occupations	ours 923	paper 923	exact
+failed	SC2 sample tasks	ours 14,561	paper 16,817	4 percent band; gap -2256
+passed	SC2 sample occupations	ours 711	paper 715	4 percent band; gap -4
+failed	SC3 cut-off low (dollars)	ours 3,481.55	paper 2,934	4 percent band; ratio 1.1866
+failed	SC3 cut-off high (dollars)	ours 4,246.77	paper 3,627	4 percent band; ratio 1.1709
+report	SC4 value class of the 24 GWAs shown	22 of 24 agree		4.A.4.a.8 ours low paper medium; 4.A.4.a.6 ours medium paper low
+passed	tests on made-up files (test/run_tests.py)	26 of 26	T1 hand case, T2 chain against an independent reference, T3 eight switches, T4 two stops, T5 the similarity-file path, T6 grant years at the edges and the place of the cap (added at the second check); planted errors P1 to P9 each fail T2
+passed	run from a clean copy (mktemp -d)	gwa.tsv, summary.tsv, choices.tsv byte for byte the same; tests 23 of 23
+not run	main number: Figure 15.1, top bar "Interacting with computers" 1.646 and the ranking of 24 activities	needs the AI Patent Dataset (1.02 GB), PatentsView titles and the language model; none fetched or called

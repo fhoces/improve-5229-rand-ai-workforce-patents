@@ -1,0 +1,38 @@
+gwa	name	value	n_occ	n_task	value_class
+4.A.1.a.1	Getting Information	4096.1281581028597	400	746	medium
+4.A.1.a.2	Monitoring Processes, Materials, or Surroundings	3937.3108814362909	334	580	medium
+4.A.1.b.1	Identifying Objects, Actions, and Events	2730.0397141763497	72	83	low
+4.A.1.b.2	Inspecting Equipment, Structures, or Materials	3967.8107621848262	365	745	medium
+4.A.1.b.3	Estimating the Quantifiable Characteristics of Products, Events, or Information	3031.3591111434625	215	306	low
+4.A.2.a.1	Judging the Qualities of Objects, Services, or People	4402.1721175621842	183	378	high
+4.A.2.a.2	Processing Information	3280.5132598195755	181	281	low
+4.A.2.a.3	Evaluating Information to Determine Compliance with Standards	3960.8955295648461	69	108	medium
+4.A.2.a.4	Analyzing Data or Information	6280.6894188144815	173	330	high
+4.A.2.b.1	Making Decisions and Solving Problems	4246.769994841522	309	488	medium
+4.A.2.b.2	Thinking Creatively	4694.9230913718065	293	835	high
+4.A.2.b.3	Updating and Using Relevant Knowledge	4561.1998167181227	159	243	high
+4.A.2.b.4	Developing Objectives and Strategies	5786.6240736286854	73	121	high
+4.A.2.b.5	Scheduling Work and Activities	3198.7527518109778	86	102	low
+4.A.2.b.6	Organizing, Planning, and Prioritizing Work	3561.6864888619089	97	111	medium
+4.A.3.a.1	Performing General Physical Activities	2866.6333346194897	336	1148	low
+4.A.3.a.2	Handling and Moving Objects	3124.9341505922457	410	2387	low
+4.A.3.a.3	Controlling Machines and Processes	3192.7391909452735	232	656	low
+4.A.3.a.4	Operating Vehicles, Mechanized Devices, or Equipment	3095.2603812052116	73	118	low
+4.A.3.b.1	Working with Computers	3358.8458756305486	86	188	low
+4.A.3.b.4	Repairing and Maintaining Mechanical Equipment	2986.0997380126068	268	576	low
+4.A.3.b.6	Documenting/Recording Information	4133.9985697705461	551	1214	medium
+4.A.4.a.1	Interpreting the Meaning of Information for Others	4390.9186073793589	144	204	high
+4.A.4.a.2	Communicating with Supervisors, Peers, or Subordinates	4208.9825714734816	414	753	medium
+4.A.4.a.3	Communicating with People Outside the Organization	3482.4107345368225	138	223	medium
+4.A.4.a.4	Establishing and Maintaining Interpersonal Relationships	4853.9204125157667	23	28	high
+4.A.4.a.5	Assisting and Caring for Others	4342.8223436954213	163	528	high
+4.A.4.a.6	Selling or Influencing Others	3481.5465020301676	124	189	medium
+4.A.4.a.7	Resolving Conflicts and Negotiating with Others	4795.3978996796141	67	94	high
+4.A.4.a.8	Performing for or Working Directly with the Public	3410.8143549265683	62	97	low
+4.A.4.b.3	Training and Teaching Others	4371.3057571294321	282	483	high
+4.A.4.b.4	Guiding, Directing, and Motivating Subordinates	4185.5641275326752	386	1017	medium
+4.A.4.b.5	Coaching and Developing Others	3935.4515928920205	37	46	medium
+4.A.4.b.6	Providing Consultation and Advice to Others	4737.8010211366536	239	557	high
+4.A.4.c.1	Performing Administrative Activities	3108.7104000017066	165	306	low
+4.A.4.c.2	Staffing Organizational Units	5074.9554466919271	52	79	high
+4.A.4.c.3	Monitoring and Controlling Resources	3691.9593277949079	283	425	medium

@@ -1,0 +1,26 @@
+PASS  T1 hand case
+PASS  T2 setup: made-up files hold a task with more than 200 AI matches  (260 before the cap; the reference has 30 GWAs, 140 tasks)
+PASS  T2 chain equals reference (embedder path)  largest gap 2.91e-16
+PASS  T5 similarity path equals reference  largest gap 2.91e-16
+PASS  T3 switch occupations=all_onet changes the result
+PASS  T3 switch keep_suppressed=False changes the result
+PASS  T3 switch match_pool=all_then_ai changes the result
+PASS  T3 switch gwa_patent_mean=pooled changes the result
+PASS  T3 switch cutoff_set=shown changes the result
+PASS  T3 switch threshold=0.9 changes the result
+PASS  T3 switch max_matches=50 changes the result
+PASS  T3 switch year_max=2010 changes the result
+PASS  T6 edge case defaults  want {'alpha': 2, 'beta': 3} got {'alpha': 2.0, 'beta': 3.0, 'gamma': 0.0, 'delta': 0.0}
+PASS  T6 edge case max_matches=2  want {'alpha': 2, 'beta': 2} got {'alpha': 2.0, 'beta': 2.0, 'gamma': 0.0, 'delta': 0.0}
+PASS  T6 edge case max_matches=2 match_pool=all_then_ai  want {'alpha': 2, 'beta': 1} got {'alpha': 2.0, 'beta': 1.0, 'gamma': 0.0, 'delta': 0.0}
+PASS  T4 missing input stops with its name
+PASS  T4 no embedder and no scores: stops
+PASS  P1 weight not normalised: T2 fails as it must  largest gap 23.2
+PASS  P2 GWA means pooled: T2 fails as it must  largest gap inf
+PASS  P3 earnings by broad group: T2 fails as it must  largest gap 0.245
+PASS  P4 threshold 0.75: T2 fails as it must  largest gap inf
+PASS  P5 cap ignored: T2 fails as it must  largest gap 7.5
+PASS  P6 non-AI patents counted: T2 fails as it must  largest gap inf
+PASS  P7 once per DWA: T2 fails as it must  largest gap inf
+PASS  P8 breakout codes kept: T2 fails as it must  largest gap inf
+PASS  P9 plain mean over sectors: T2 fails as it must  largest gap 0.171
